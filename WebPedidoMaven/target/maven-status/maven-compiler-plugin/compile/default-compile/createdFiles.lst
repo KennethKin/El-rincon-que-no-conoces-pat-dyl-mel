@@ -1,0 +1,15 @@
+com\upec\webpedidomaven\JakartaRestConfiguration.class
+com\upec\webpedidomaven\Restaurante.class
+com\upec\webpedidomaven\Permisos.class
+com\upec\webpedidomaven\Pedido.class
+com\upec\webpedidomaven\Repartidor.class
+com\upec\webpedidomaven\Usuario.class
+com\upec\webpedidomaven\Menu.class
+com\upec\webpedidomaven\Detallepedido.class
+com\upec\webpedidomaven\Factura.class
+com\upec\webpedidomaven\Asignacionpedido.class
+com\upec\webpedidomaven\beans\UsuarioService.class
+com\upec\webpedidomaven\resources\JakartaEE11Resource.class
+com\upec\webpedidomaven\Historialpedido.class
+com\upec\webpedidomaven\Rol.class
+com\upec\webpedidomaven\Cliente.class

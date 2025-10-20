@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/conf/persistence.xml</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/dao/MenuDAO.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/model/Menu.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/controller/MenuJpaController.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/service/MenuServlet.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/web/menu.jsp</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/web/testRestaurantes.jsp</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/controller/RestauranteJpaController.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/model/Restaurante.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/web/tienda.jsp</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/web/EliminarUsuario.jsp</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/model/Usuario.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/service/EliminarMenuServlet.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/src/java/com/upec/mdp/service/EditarMenuServlet.java</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/web/index.jsp</file>
+            <file>file:/C:/Users/Patrick/OneDrive/Documentos/NetBeansProjects/ProyectoPedido/web/Login.jsp</file>
+        </group>
+    </open-files>
+</project-private>
